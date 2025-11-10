@@ -1,0 +1,65 @@
+# DFT计算配置文件
+# DFT Calculation Configuration File
+
+# 计算后端 | Calculation Backend
+backend: gpaw  # Options: gpaw, qe, vasp
+
+# 交换关联泛函 | Exchange-Correlation Functional
+xc: PBE  # Options: PBE, LDA, HSE06, PBE0
+
+# k点采样 | k-point Sampling
+kpts:
+  monolayer: [12, 12, 1]
+  bilayer: [12, 12, 1]
+  bulk: [12, 12, 6]
+
+# 计算模式 | Calculation Mode
+mode: pw  # Options: pw (plane wave), lcao (linear combination of atomic orbitals)
+
+# 截断能量 (eV) | Cutoff Energy (eV)
+encut: 400.0
+
+# 收敛标准 | Convergence Criteria
+convergence:
+  energy: 1.0e-6  # eV
+  density: 1.0e-4
+  forces: 0.05    # eV/Å
+
+# 优化参数 | Optimization Parameters
+optimization:
+  fmax: 0.05      # eV/Å
+  max_steps: 200
+
+# 光学性质计算 | Optical Properties Calculation
+optical:
+  energy_range: [0.0, 5.0]  # eV
+  n_energy_points: 1000
+  broadening: 0.1  # eV
+
+# 并行化 | Parallelization
+parallel:
+  n_cores: 4
+  use_mpi: true
+
+# 输出设置 | Output Settings
+output:
+  save_wavefunctions: false
+  save_density: false
+  verbosity: 1  # 0: quiet, 1: normal, 2: verbose
+
+# 材料特定设置 | Material-Specific Settings
+materials:
+  MoS2:
+    lattice_constant: 3.160  # Å
+    interlayer_distance: 6.15  # Å
+    spin_polarized: false
+
+  WS2:
+    lattice_constant: 3.153  # Å
+    interlayer_distance: 6.18  # Å
+    spin_polarized: false
+
+  MoSe2:
+    lattice_constant: 3.288  # Å
+    interlayer_distance: 6.46  # Å
+    spin_polarized: false

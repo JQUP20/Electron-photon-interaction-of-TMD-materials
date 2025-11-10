@@ -1,0 +1,148 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+
+# Data files
+data/raw/*.csv
+data/raw/*.txt
+data/raw/*.json
+data/processed/*.npy
+data/processed/*.npz
+data/processed/*.h5
+data/processed/*.hdf5
+data/results/*.csv
+data/results/*.png
+data/results/*.pdf
+
+# Large DFT output files
+*.cube
+*.xml
+*.wfc*
+*.save/
+*.out
+*.log
+*.gpw
+*.txt.bak
+OUTCAR
+CONTCAR
+CHG
+CHGCAR
+DOSCAR
+EIGENVAL
+IBZKPT
+OSZICAR
+PCDAT
+POTCAR
+WAVECAR
+XDATCAR
+vasprun.xml
+
+# Model weights and checkpoints
+models/*.pth
+models/*.h5
+models/*.pkl
+saved_models/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation builds
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# Distribution / packaging
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# Scientific data formats
+*.cif
+*.poscar
+*.POSCAR
+*.vasp
+*.traj
+
+# Exclude large datasets but keep directory structure
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/results/*
+!data/results/.gitkeep
